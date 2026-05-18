@@ -10,22 +10,45 @@
         title="{i18n>title}"
     >
         <content>
-            <Table id="_IDGenTable1" items="{/Employees}">
+            <Input id="_IDGenInput1" placeholder="Enter Emp ID" />
+            <Button id="_IDGenButton"
+                text="Go"
+                press="onGoPress"
+            />
+            <Table
+                id="_IDGenTable1"
+                items="{/Employees}"
+            >
                 <columns>
                     <Column id="_IDGenColumn">
-                        <Text id="_IDGenText" text="Emp ID"/>
+                        <Text
+                            id="_IDGenText"
+                            text="Emp ID"
+                        />
                     </Column>
 
                     <Column id="_IDGenColumn1">
-                        <Text id="_IDGenText1" text="Emp Name"/>
+                        <Text
+                            id="_IDGenText1"
+                            text="Emp Name"
+                        />
                     </Column>
                 </columns>
-        
+
                 <items>
-                    <ColumnListItem id="_IDGenColumnListItem" type="Navigation">
+                    <ColumnListItem
+                        id="_IDGenColumnListItem"
+                        type="Navigation"
+                    >
                         <cells>
-                            <Text id="_IDGenText2" text="{empid}"/>
-                            <Text id="_IDGenText3" text="{name}"/>
+                            <Text
+                                id="_IDGenText2"
+                                text="{empid}"
+                            />
+                            <Text
+                                id="_IDGenText3"
+                                text="{name}"
+                            />
                         </cells>
                     </ColumnListItem>
                 </items>
