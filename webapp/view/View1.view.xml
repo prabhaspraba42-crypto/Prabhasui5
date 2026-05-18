@@ -1,0 +1,35 @@
+<mvc:View
+    xmlns:unified="sap.ui.unified"
+    controllerName="project2.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:m="sap.ui.layout.form"
+    xmlns="sap.m"
+>
+    <Page
+        id="page"
+        title="{i18n>title}"
+    >
+        <content>
+            <Table id="_IDGenTable1" items="{/Employees}">
+                <columns>
+                    <Column id="_IDGenColumn">
+                        <Text id="_IDGenText" text="Emp ID"/>
+                    </Column>
+
+                    <Column id="_IDGenColumn1">
+                        <Text id="_IDGenText1" text="Emp Name"/>
+                    </Column>
+                </columns>
+        
+                <items>
+                    <ColumnListItem id="_IDGenColumnListItem" type="Navigation">
+                        <cells>
+                            <Text id="_IDGenText2" text="{empid}"/>
+                            <Text id="_IDGenText3" text="{name}"/>
+                        </cells>
+                    </ColumnListItem>
+                </items>
+            </Table>
+        </content>
+    </Page>
+</mvc:View>
